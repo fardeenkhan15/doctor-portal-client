@@ -55,5 +55,9 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "overrides": {
+    "cross-spawn": "^7.1.2",
+    "webpack-dev-middleware": "^7.4.6"
   }
 }
